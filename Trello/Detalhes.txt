@@ -1,0 +1,9 @@
+Os detalhes realizados na ficha anterior relacionam-se com a organização e planeamento do projeto. Eles incluem:
+1. **Objetivos do Projeto**: Definição clara dos objetivos que o projeto pretende alcançar.
+2. **Visão do Projeto**: Delimitação do que está incluído e excluído do projeto.
+3. **Requisitos do Projeto**: Lista detalhada dos requisitos funcionais e não funcionais.
+4. **Cronograma do Projeto**: Planejamento temporal das atividades e marcos importantes.
+5. **Recursos Necessários**: Identificação dos recursos humanos, materiais e financeiros necessários.
+6. **Riscos e Mitigações**: Análise dos possíveis riscos e estratégias para mitigá-los.
+7. **Stakeholders**: Identificação das partes interessadas e suas expectativas.
+
